@@ -8,7 +8,7 @@
   "status": "Ongoing",
   "genres": ["Guide", "Fantasy", "Slice of Life"],
   "description": "Curated starter entry inside YoMiTsu One Novel demonstrating Creator CMS publishing, glossary-protected translation, bilingual reading, and offline EPUB export.",
-  "cover_url": "https://raw.githubusercontent.com/OneShadowAK/YoMiTsu/main/assets/app_icon.png",
+  "cover_url": "https://raw.githubusercontent.com/YoMiTsuApp/YoMiTsu/main/assets/app_icon.png",
   "chapters": [
     {
       "number": 1,

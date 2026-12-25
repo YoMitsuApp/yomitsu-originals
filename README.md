@@ -1,6 +1,6 @@
 # YoMiTsu Originals (`yomitsu-originals`)
 
-Cloud catalog repository backing **YoMiTsu One Novel** and the hidden **7-Tap Creator CMS** inside **YoMiTsu / KoMitsu v3.0**.
+Cloud catalog repository backing **YoMiTsu One Novel** and the hidden **7-Tap Creator CMS** inside **YoMiTsu v3.0**.
 
 ## Layout
 
