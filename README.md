@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YoMitsuApp/.github/main/assets/yomitsu_logo.png" width="96" height="96" alt="YoMiTsu Logo" />
+  <img src="https://raw.githubusercontent.com/YoMitsuApp/.github/main/assets/yomitsu-app-logo.png" width="96" height="96" alt="YoMiTsu Digital Neko App Logo" />
   <h1>yomitsu-originals</h1>
   <p>Cloud catalog repository backing <b>YoMiTsu One Novel</b> and creator works.</p>
   <p>
